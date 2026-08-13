@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Vitória Vale | Portfólio</title>
+
+  <!-- Fontes -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="assests/css/style.css">
+</head>
+
+<body>
+
+  <!-- Cabeçalho -->
+  <header class="header container">
+
+    <nav class="nav">
+
+      <button class="nav-btn" onclick="openModal('modal-sobre')">
+        Sobre mim
+      </button>
+
+      <button class="nav-btn" onclick="openModal('modal-tecnologias')">
+        Tecnologias
+      </button>
+
+    </nav>
+
+    <div class="social-links">
+
+      <a href="https://www.instagram.com/viitori4xs_"
+         target="_blank">
+        Instagram
+      </a>
+
+      <button class="nav-btn" onclick="openModal('modal-email')">
+        E-mail
+      </button>
+
+    </div>
+
+  </header>
+
+
+  <!-- Página principal -->
+  <main class="hero container">
+
+    <div class="hero-content">
+
+      <h1 class="title">
+        Vitória Vale
+      </h1>
+
+      <p class="subtitle">
+        Estudante de Informática para Internet • IFRN
+      </p>
+
+      <p class="description">
+        Sou estudante de Informática para Internet no IFRN e tenho interesse
+        em tecnologia e desenvolvimento web. Gosto de aprender coisas novas
+        e estou buscando melhorar meus conhecimentos na área.
+      </p>
+
+      <a href=""
+         target="_blank"
+         class="btn">
+        Vamos conversar
+      </a>
+
+    </div>
+
+
+    <!-- Foto -->
+    <div class="hero-image">
+
+      <img src="assests/img/WhatsApp Image 2026-08-12 at 18.12.56.jpeg" alt="Foto de Vitória Vale">
+
+    </div>
+
+  </main>
+
+
+  <!-- Modal Sobre Mim -->
+  <div id="modal-sobre" class="modal">
+
+    <div class="modal-content">
+
+      <span class="close-btn" onclick="closeModal('modal-sobre')">
+        &times;
+      </span>
+
+      <h2>Sobre mim</h2>
+
+      <p class="modal-text">
+        Olá! Meu nome é Vitória Vale. Sou estudante de Informática para
+        Internet no IFRN.
+
+        <br><br>
+
+        Tenho interesse em tecnologia e desenvolvimento web e estou sempre
+        buscando aprender e melhorar meus conhecimentos na área.
+      </p>
+
+    </div>
+
+  </div>
+
+
+  <!-- Modal Tecnologias -->
+  <div id="modal-tecnologias" class="modal">
+
+    <div class="modal-content">
+
+      <span class="close-btn" onclick="closeModal('modal-tecnologias')">
+        &times;
+      </span>
+
+      <h2>Tecnologias</h2>
+
+      <p class="modal-text">
+        Algumas tecnologias e assuntos que estudo:
+      </p>
+
+      <div class="tech-tags">
+
+        <span class="tech-card">
+          HTML5 e CSS3
+        </span>
+
+        <span class="tech-card">
+          JavaScript
+        </span>
+
+        <span class="tech-card">
+          Git e GitHub
+        </span>
+
+        <span class="tech-card">
+          UI/UX
+        </span>
+
+        <span class="tech-card">
+          Lógica de Programação
+        </span>
+
+      </div>
+
+    </div>
+
+  </div>
+
+
+  <!-- Modal E-mail -->
+  <div id="modal-email" class="modal">
+
+    <div class="modal-content">
+
+      <span class="close-btn" onclick="closeModal('modal-email')">
+        &times;
+      </span>
+
+      <h2>Entre em contato</h2>
+
+      <p class="modal-text">
+        Você pode entrar em contato comigo pelo e-mail:
+      </p>
+
+      <div class="email-box">
+        <code>vitoria.vale@escolar.ifrn.edu.br</code>
+      </div>
+
+      <a href="mailto:vitoria.vale@escolar.ifrn.edu.br"
+         class="btn email-btn">
+        Enviar e-mail
+      </a>
+
+    </div>
+
+  </div>
+
+
+  <!-- JavaScript -->
+  <script src="assests/js/script.js"></script>
+
+</body>
+
+</html>

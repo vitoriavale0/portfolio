@@ -1,0 +1,94 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    min-height: 100vh;
+    padding: 30px 15px;
+  }
+  
+  .container {
+    max-width: 1100px;
+    margin: auto;
+  }
+  
+  .header {
+    display: flex;
+    justify-content: space-between;
+    padding: 18px 25px;
+    border-radius: 8px;
+  }
+  
+  .nav,
+  .social-links {
+    display: flex;
+    gap: 20px;
+  }
+  
+  .hero {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 40px;
+    margin-top: 50px;
+  }
+  
+  .hero-content {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  .hero-image img {
+    width: 350px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 50%;
+  }
+  
+  .tech-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 15px;
+  }
+  
+  .modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    align-items: center;
+    justify-content: center;
+    padding: 15px;
+  }
+  
+  .modal-content {
+    max-width: 500px;
+    width: 100%;
+    padding: 30px;
+    position: relative;
+  }
+  
+  .email-box {
+    padding: 12px;
+    margin: 15px 0;
+    text-align: center;
+  }
+  
+  @media (max-width: 700px) {
+    .hero {
+      grid-template-columns: 1fr;
+    }
+  
+    .hero-image {
+      order: -1;
+      text-align: center;
+    }
+  
+    .hero-image img {
+      width: 280px;
+      height: 280px;
+    }
+  }
